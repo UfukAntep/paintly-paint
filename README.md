@@ -72,7 +72,7 @@ When you download a file, your browser marks it as "downloaded from the internet
 
 ### 🪟 Installing on Windows
 
-Run `PaintlyPaint-x.y.z-win-setup.exe` (or the portable `.exe`). Windows SmartScreen may say *"Windows protected your PC"*. This happens for the same reason as on macOS: the app isn't signed with a paid code-signing certificate. Click **More info → Run anyway**.
+Run `PaintlyPaint-x.y.z-win-setup.exe` (or the portable `.exe`). The installed version can later update itself: click **Download** in the update message, then **Restart and update**. Windows SmartScreen may say *"Windows protected your PC"*. This happens for the same reason as on macOS: the app isn't signed with a paid code-signing certificate. Click **More info → Run anyway**.
 
 ---
 
@@ -98,6 +98,7 @@ AI-style tools that run **on your computer**, no account and no upload needed. F
 | 🔍 **Smart Upscale** | Enlarges 2×, 3× or 4× with crisp edges and no halos. |
 | ↔️ **Content-Aware Scale** | Changes width or height without squashing people and objects. |
 | 🎞️ **Photo Filters** | 17 Instagram-style looks (warm, vintage, cinematic, noir…) with live thumbnails. |
+| 📝 **Copy Text from Image** *(new)* | Reads the text in a picture on your computer (`Ctrl` `Alt` `T`), best with English and Turkish. Copy it or add it as a text layer. |
 | ✨ **Generative Fill** | Describe what should appear in a selection. Uses your own OpenAI key (optional); without it, the area is filled on-device. |
 | ↔ **Before / After** | After every smart operation, drag the split line to compare, then keep or revert. |
 
@@ -106,11 +107,13 @@ AI-style tools that run **on your computer**, no account and no upload needed. F
 <td width="50%" valign="top">
 
 ### 🎨 Drawing & painting
-- **Paintbrush** with 7 brush types — round, calligraphy, marker, crayon, oil, watercolor, natural pencil
+- **Paintbrush** with 8 brush types — round, calligraphy, marker, crayon, oil, watercolor, natural pencil, texture
 - Adjustable **size, hardness, antialiasing** and **blend mode**
 - Pixel-perfect **Pencil**, soft **Airbrush**, **Eraser** (right-click paints the secondary color)
 - **Paint Bucket** with tolerance, contiguous/global fill and layer/image sampling
-- **Gradients** — linear, reflected, radial, diamond, conical, plus transparency mode
+- **Gradients** — linear, reflected, radial, diamond, conical, plus transparency mode and an **editor for many-colored gradients** *(new)*
+- **Pattern fill** *(new)*: 12 patterns, or make your own from a selection
+- **Symmetry** *(new)*: mirror your strokes or draw mandalas
 - **Clone Stamp** and **Recolor** tools
 - **Color Picker** with 1/3×3/5×5/9×9 sampling
 - **Brush presets**, custom brushes from any selection, stroke **smoothing**, spacing, scatter
@@ -129,6 +132,9 @@ AI-style tools that run **on your computer**, no account and no upload needed. F
 - **Text layers** with any font, size, style and alignment that you can **edit again** any time
 - **Pen tool** for Bézier paths: turn them into selections, fill or stroke them
 - **Curved text** *(new)*: bend text into an arc or run it along a pen path, and it stays editable
+- **All your installed fonts** *(new)* with preview and search
+- **Stickers and emoji** *(new)* that you can scale without losing quality
+- **Annotate tool** *(new)*: numbers, arrows, boxes, highlighter, and pixelate for private details
 - Change the color of a shape while it still has handles, like Paint.NET
 
 </td>
@@ -137,7 +143,7 @@ AI-style tools that run **on your computer**, no account and no upload needed. F
 <td valign="top">
 
 ### ✂️ Selections
-- **Rectangle**, **Ellipse**, **Lasso** and **Wand**
+- **Rectangle**, **Ellipse**, **Wand** and **Lasso**: free, **polygonal** or **magnetic** *(new)*
 - Replace, add, subtract, intersect, xor modes
 - Animated marching ants 🐜
 - **Free Transform** (`Ctrl` `T`): move, scale, **rotate, skew, distort, perspective** and **warp**
@@ -145,6 +151,7 @@ AI-style tools that run **on your computer**, no account and no upload needed. F
 - Crop to selection, erase / fill selection, invert selection
 - **Modify selection** *(new)*: expand, contract, feather, border, smooth and **refine edge** (hair, fur)
 - **Select by color range** *(new)* with a live preview
+- **Save selections** *(new)* and load them again later
 
 </td>
 <td valign="top">
@@ -152,7 +159,8 @@ AI-style tools that run **on your computer**, no account and no upload needed. F
 ### 🧅 Layers
 - Unlimited layers with thumbnails, **groups (folders)** and **layer masks**
 - **Adjustment layers** you can change later, and **layer effects** (drop shadow, stroke, glow, inner shadow, color overlay)
-- Opacity, visibility and **18 blend modes**
+- Opacity, visibility and **18 blend modes**, right in the Layers panel
+- **Layer locks** *(new)*: transparency, pixels or position
 - Add, delete, duplicate, merge down, flatten, drag to reorder
 - Import an image as a new layer
 - Flip and **rotate / zoom** individual layers
@@ -189,11 +197,15 @@ Every effect has a **live preview**.
 <td valign="top">
 
 ### 🖼️ Image & files
-- Open **PNG, JPG, BMP, GIF, WebP, ICO, SVG, AVIF, PSD, TIFF** and **HEIC** (iPhone photos)
-- Save as **PNG, JPG, WebP, BMP, ICO, TIFF, PSD** (with layers), the layered **`.ppaint`** format, or **animated GIF** (one frame per layer)
+- Open **PNG, JPG, BMP, GIF, WebP, ICO, SVG, AVIF, PSD, TIFF, PDF** *(new)* and **HEIC** (iPhone photos)
+- **Camera RAW** *(new)*: opens the preview picture stored inside CR2, NEF, ARW, DNG and similar files (no RAW development)
+- Save as **PNG, JPG, WebP, BMP, ICO, TIFF, PSD** (with layers), **PDF** (one page or a page per layer), the layered **`.ppaint`** format, or **animated GIF** (one frame per layer)
 - Print-ready **CMYK TIFF** and **16-bit TIFF**, **CMYK preview** with gamut warning
 - **Macros** and **batch processing** of whole folders
 - **Autosave** and crash recovery
+- **Quick Export** *(new)*: one key (`Ctrl` `Shift` `P`) saves a PNG, JPEG or WebP copy to your folder
+- **Ready-made sizes** *(new)* for social media, video, print and screens
+- **Collage maker** *(new)* and **pixel art** with classic palettes and animation frames *(new)*
 - Resize (smooth or nearest neighbor), canvas size with anchor, auto-crop
 - Flip and rotate 90° / 180°
 - Multiple images in **tabs**, drag & drop to open
@@ -207,10 +219,11 @@ Every effect has a **live preview**.
 ### 💖 Made to feel nice
 - Soft pastel UI with **light & dark themes** and 8 accent colors
 - Bouncy animations everywhere, plus a little splash screen 🎉
-- Unlimited **undo / redo** with a clickable **History** panel
+- Unlimited **undo / redo** with a clickable **History** panel and **snapshots** *(new)*
 - Zoom 1%–6400%, pixel grid, rulers, trackpad pinch-zoom
 - **Navigator**, **Histogram** and **Info** panels
 - **Search features** box: type what you want to do and run it
+- A one-minute **tour** and a sample image to play with *(new)*
 - Tooltips on every tool, **in-app update notifications**
 - **Plugins**: add your own effects (safely sandboxed)
 - Native-feeling shortcuts on Windows (Ctrl) and macOS (⌘), and **your own shortcuts** *(new)* for any command or tool
@@ -265,7 +278,7 @@ Found a typo or awkward wording? [Open an issue](../../issues) and tell me, than
 | Paint Bucket / Gradient | `F` / `G` | | Crop to selection | `Ctrl` `Shift` `X` |
 | Color Picker | `K` | | Resize / Canvas size | `Ctrl` `R` / `Ctrl` `Shift` `R` |
 | Clone Stamp / Recolor | `L` / `R` | | New layer | `Ctrl` `Shift` `N` |
-| Text | `T` | | Zoom in / out / fit | `Ctrl` `+` / `-` / `B` |
+| Text / Annotate | `T` / `N` | | Zoom in / out / fit | `Ctrl` `+` / `-` / `B` |
 | Line, Shapes (cycle) | `O` | | Repeat last effect | `Ctrl` `F` |
 | Brush size − / + | `[` / `]` | | Swap colors | `X` |
 | Pan anywhere | `Space` + drag | | Finish / cancel edit | `Enter` / `Esc` |

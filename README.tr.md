@@ -72,7 +72,7 @@ Tarayıcı indirdiğin her dosyaya "internetten indirildi" işareti (*karantina*
 
 ### 🪟 Windows'a kurulum
 
-`PaintlyPaint-x.y.z-win-setup.exe` dosyasını (ya da taşınabilir `.exe`'yi) çalıştır. Windows SmartScreen *"Windows bilgisayarınızı korudu"* diyebilir. Sebebi macOS'takiyle aynı: uygulama ücretli bir kod imzalama sertifikasıyla imzalanmadı. **Ek bilgi → Yine de çalıştır**'a tıkla.
+`PaintlyPaint-x.y.z-win-setup.exe` dosyasını (ya da taşınabilir `.exe`'yi) çalıştır. Kurulu sürüm sonradan kendini güncelleyebilir: güncelleme mesajında **İndir**'e, sonra **Yeniden başlat ve güncelle**'ye tıkla. Windows SmartScreen *"Windows bilgisayarınızı korudu"* diyebilir. Sebebi macOS'takiyle aynı: uygulama ücretli bir kod imzalama sertifikasıyla imzalanmadı. **Ek bilgi → Yine de çalıştır**'a tıkla.
 
 ---
 
@@ -98,6 +98,7 @@ Tarayıcı indirdiğin her dosyaya "internetten indirildi" işareti (*karantina*
 | 🔍 **Akıllı Büyüt** | 2×, 3× ya da 4× büyütür; kenarlar keskin kalır, hale oluşmaz. |
 | ↔️ **İçerik Duyarlı Ölçekle** | Kişileri ve nesneleri ezmeden genişliği ya da yüksekliği değiştirir. |
 | 🎞️ **Fotoğraf Filtreleri** | Canlı önizlemeli 17 Instagram tarzı ton (sıcak, vintage, sinematik, noir…). |
+| 📝 **Görüntüdeki Metni Kopyala** *(yeni)* | Resimdeki yazıyı bilgisayarında okur (`Ctrl` `Alt` `T`); en iyi Türkçe ve İngilizcede çalışır. Kopyala ya da metin katmanı olarak ekle. |
 | ✨ **Üretken Doldurma** | Seçimde ne görünmesi gerektiğini yaz. Kendi OpenAI anahtarınla çalışır (isteğe bağlı); anahtarsız alan bilgisayarında doldurulur. |
 | ↔ **Önce / Sonra** | Her akıllı işlemden sonra ayırma çizgisini sürükleyerek karşılaştır, sonra koru ya da geri al. |
 
@@ -106,11 +107,13 @@ Tarayıcı indirdiğin her dosyaya "internetten indirildi" işareti (*karantina*
 <td width="50%" valign="top">
 
 ### 🎨 Çizim ve boyama
-- 7 fırça tipi: yuvarlak, kaligrafi, keçeli kalem, pastel boya, yağlı boya, suluboya, doğal kurşun kalem
+- 8 fırça tipi: yuvarlak, kaligrafi, keçeli kalem, pastel boya, yağlı boya, suluboya, doğal kurşun kalem, doku
 - **Boyut, sertlik, kenar yumuşatma** ve **karışım modu** ayarları
 - Piksel hassasiyetinde **Kurşun Kalem**, yumuşak **Sprey**, **Silgi** (sağ tık ikincil renkle boyar)
 - Toleranslı, bitişik/genel dolgulu **Boya Kovası**
-- **Degrade**: doğrusal, yansıyan, dairesel, elmas, konik ve şeffaflık modu
+- **Degrade**: doğrusal, yansıyan, dairesel, elmas, konik ve şeffaflık modu; **çok renkli gradyan düzenleyici** *(yeni)*
+- **Desenle doldurma** *(yeni)*: 12 hazır desen ya da seçimden kendi desenin
+- **Simetri** *(yeni)*: çizgilerini aynala ya da mandala çiz
 - **Klon Damgası** ve **Yeniden Renklendir**
 - 1 / 3×3 / 5×5 / 9×9 örneklemeli **Renk Seçici**
 - **Fırça ön ayarları**, seçimden özel fırça, titreme önleyici **yumuşatma**, aralık, dağılma
@@ -129,6 +132,9 @@ Tarayıcı indirdiğin her dosyaya "internetten indirildi" işareti (*karantina*
 - İstediğin zaman **yeniden düzenlenebilen yazı katmanları** (yazı tipi, boyut, stil, hizalama)
 - Bézier yollar için **Kalem aracı**: seçime çevir, doldur ya da konturla
 - **Eğri yazı** *(yeni)*: yazıyı kavis şeklinde bük ya da bir kalem yolu boyunca yürüt; düzenlenebilir kalır
+- Bilgisayarındaki **tüm yazı tipleri** *(yeni)*, önizleme ve aramayla
+- Kalite kaybetmeden büyütülen **çıkartma ve emojiler** *(yeni)*
+- **İşaretleme aracı** *(yeni)*: numara, ok, kutu, vurgu ve özel bilgiler için pikselleştirme
 - Şekil hâlâ tutamaçlıyken rengini değiştir, Paint.NET'teki gibi
 
 </td>
@@ -137,7 +143,7 @@ Tarayıcı indirdiğin her dosyaya "internetten indirildi" işareti (*karantina*
 <td valign="top">
 
 ### ✂️ Seçimler
-- **Dikdörtgen**, **Elips**, **Kement** ve **Değnek**
+- **Dikdörtgen**, **Elips**, **Değnek** ve **Kement**: serbest, **çokgen** ya da **manyetik** *(yeni)*
 - Değiştir, ekle, çıkar, kesişim, xor modları
 - Hareketli "karınca" kenarlıklar 🐜
 - **Serbest Dönüştür** (`Ctrl` `T`): taşı, ölçekle, **döndür, eğ, boz, perspektif** ve **bük (warp)**
@@ -145,6 +151,7 @@ Tarayıcı indirdiğin her dosyaya "internetten indirildi" işareti (*karantina*
 - Seçime kırp, seçimi sil / doldur, seçimi tersine çevir
 - **Seçimi değiştir** *(yeni)*: genişlet, daralt, yumuşat, kenarlık, düzgünleştir ve **kenarı iyileştir** (saç, tüy)
 - Canlı önizlemeli **renk aralığına göre seç** *(yeni)*
+- **Seçimleri kaydet** *(yeni)* ve sonra yeniden yükle
 
 </td>
 <td valign="top">
@@ -152,7 +159,8 @@ Tarayıcı indirdiğin her dosyaya "internetten indirildi" işareti (*karantina*
 ### 🧅 Katmanlar
 - Küçük resimli, sınırsız katman, **gruplar (klasörler)** ve **katman maskeleri**
 - Sonradan değiştirilebilen **ayar katmanları** ve **katman efektleri** (gölge, kontur, parıltı, iç gölge, renk kaplaması)
-- Opaklık, görünürlük ve **18 karışım modu**
+- Opaklık, görünürlük ve **18 karışım modu**, doğrudan Katmanlar panelinde
+- **Katman kilitleri** *(yeni)*: saydamlık, pikseller ya da konum
 - Ekle, sil, çoğalt, aşağı birleştir, düzleştir, sürükleyerek sırala
 - Dosyadan katman olarak içe aktar
 - Katmanı çevir, **döndür / yakınlaştır**
@@ -189,11 +197,15 @@ Her efektte **canlı önizleme** var.
 <td valign="top">
 
 ### 🖼️ Resim ve dosyalar
-- **PNG, JPG, BMP, GIF, WebP, ICO, SVG, AVIF, PSD, TIFF** ve **HEIC** (iPhone fotoğrafları) açar
-- **PNG, JPG, WebP, BMP, ICO, TIFF, PSD** (katmanlarıyla), katmanlı **`.ppaint`** ya da **animasyonlu GIF** (her katman bir kare) olarak kaydeder
+- **PNG, JPG, BMP, GIF, WebP, ICO, SVG, AVIF, PSD, TIFF, PDF** *(yeni)* ve **HEIC** (iPhone fotoğrafları) açar
+- **Kamera RAW** *(yeni)*: CR2, NEF, ARW, DNG ve benzeri dosyaların içindeki önizleme resmini açar (RAW işleme yapmaz)
+- **PNG, JPG, WebP, BMP, ICO, TIFF, PSD** (katmanlarıyla), **PDF** (tek sayfa ya da her katman bir sayfa), katmanlı **`.ppaint`** ya da **animasyonlu GIF** (her katman bir kare) olarak kaydeder
 - Baskıya hazır **CMYK TIFF** ve **16-bit TIFF**, gamut uyarılı **CMYK önizleme**
 - **Makrolar** ve klasörlerce **toplu işlem**
 - **Otomatik kaydetme** ve çökme sonrası kurtarma
+- **Hızlı Dışa Aktar** *(yeni)*: tek kısayol (`Ctrl` `Shift` `P`) seçtiğin klasöre PNG, JPEG ya da WebP kopyası kaydeder
+- Sosyal medya, video, baskı ve ekranlar için **hazır boyutlar** *(yeni)*
+- **Kolaj** *(yeni)* ve klasik paletli, animasyon kareli **piksel sanatı** *(yeni)*
 - Yeniden boyutlandır, tuval boyutu (çapa ile), otomatik kırp
 - Çevir ve 90° / 180° döndür
 - **Sekmelerde** birden fazla resim, sürükle-bırak ile açma
@@ -207,10 +219,11 @@ Her efektte **canlı önizleme** var.
 ### 💖 Göze hoş gelsin diye
 - **Açık ve koyu tema**, 8 vurgu rengiyle pastel arayüz
 - Her yerde yaylı animasyonlar ve küçük bir açılış ekranı 🎉
-- Tıklanabilir **Geçmiş** paneliyle sınırsız **geri al / yinele**
+- Tıklanabilir **Geçmiş** paneliyle sınırsız **geri al / yinele** ve **anlık kopyalar** *(yeni)*
 - %1–%6400 yakınlaştırma, piksel ızgarası, cetveller, trackpad ile yakınlaştırma
 - **Gezgin**, **Histogram** ve **Bilgi** panelleri
 - **Özellik ara** kutusu: ne yapmak istediğini yaz ve çalıştır
+- Bir dakikalık **tanıtım turu** ve denemelik örnek görüntü *(yeni)*
 - Her araçta açıklama balonları, **uygulama içi güncelleme bildirimi**
 - **Eklentiler**: kendi efektlerini ekle (güvenli, yalıtılmış)
 - Windows'ta (Ctrl) ve macOS'ta (⌘) doğal kısayollar; her komut ve araç için **kendi kısayolların** *(yeni)*
@@ -261,7 +274,7 @@ Windows'taki `Ctrl`, macOS'ta `⌘` demektir. Tam liste için uygulamada **F1**'
 | Boya kovası / Degrade | `F` / `G` | | Seçime kırp | `Ctrl` `Shift` `X` |
 | Renk seçici | `K` | | Yeniden boyutlandır / Tuval boyutu | `Ctrl` `R` / `Ctrl` `Shift` `R` |
 | Klon damgası / Yeniden renklendir | `L` / `R` | | Yeni katman | `Ctrl` `Shift` `N` |
-| Metin | `T` | | Yakınlaştır / Uzaklaştır / Sığdır | `Ctrl` `+` / `-` / `B` |
+| Metin / İşaretleme | `T` / `N` | | Yakınlaştır / Uzaklaştır / Sığdır | `Ctrl` `+` / `-` / `B` |
 | Çizgi, Şekiller | `O` | | Son efekti tekrarla | `Ctrl` `F` |
 | Fırça boyutu − / + | `[` / `]` | | Renkleri değiştir | `X` |
 | Her yerde kaydır | `Boşluk` + sürükle | | Bitir / iptal | `Enter` / `Esc` |
